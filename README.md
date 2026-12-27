@@ -6,7 +6,7 @@ A Streamlit app that summarizes long PDFs or pasted text with a BART model fine-
 
 ![Pasting a text and reading its summary](docs/demo/demo.gif)
 
-A short sample text summarized locally by the fine-tuned model.
+A short sample text summarized locally by the fine-tuned model. Waiting time is cut.
 
 ## Features
 
